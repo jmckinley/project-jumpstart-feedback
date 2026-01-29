@@ -1,6 +1,6 @@
 # Project Jumpstart Feedback
 
-This repository is for bug reports and feature requests for [Project Jumpstart](https://github.com/johnmckinley/project-jumpstart) — the desktop app that prevents context rot in Claude Code projects.
+This repository is for bug reports and feature requests for [Project Jumpstart](https://github.com/jmckinley/project-jumpstart) — the desktop app that prevents context rot in Claude Code projects.
 
 ## How to Report an Issue
 
@@ -27,8 +27,8 @@ We love hearing ideas! When suggesting a feature:
 
 ## Links
 
-- [Download Project Jumpstart](https://github.com/johnmckinley/project-jumpstart/releases)
-- [Documentation](https://github.com/johnmckinley/project-jumpstart#readme)
+- [Download Project Jumpstart](https://github.com/jmckinley/project-jumpstart/releases)
+- [Documentation](https://github.com/jmckinley/project-jumpstart#readme)
 
 ---
 
